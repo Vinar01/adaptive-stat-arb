@@ -38,21 +38,15 @@ All `reports/runs/final_v3/` paths in the table refer to the saved local run; th
 
 Earned terms: **Quantitative Research, Alpha Research, Statistical Arbitrage, Systematic Trading, Machine Learning, Unsupervised Learning, PCA, OPTICS, Cointegration, Time-Series Forecasting, XGBoost, LSTM, Convergence Prediction, Structural-Break Detection (causal proxy), Risk Management, Walk-Forward Backtesting, Transaction Costs, Python**. Use “market-neutral strategy research” only with the measured exposure caveat; the realized portfolio was not exactly neutral. **C++, pybind11, Kalman filtering and a 22.8× speedup are not earned by this repository.** No CoIntegral source was present to inspect or integrate.
 
-## Candidate resume bullets
+## Resume-ready bullets
 
-**Alpha Researcher**
+**Recommended for a one-page Alpha/Strategy Researcher resume**
 
-- Built a causal ETF stat-arb research pipeline with PCA–OPTICS/cointegration discovery and calibrated convergence models; a frozen 2026 test exposed 10% realized success versus ~34% predicted, preventing an unsupported alpha claim.
-- Tested a prespecified ML trade veto against 24 fixed-threshold trades over 209 sessions; the benchmark lost 6.71% net while the combined veto abstained, revealing payoff and calibration failure rather than reliable selection skill.
+- Built a Python statistical-arbitrage pipeline across 31 ETFs using PCA–OPTICS, cointegration and walk-forward testing; clustered discovery screened **90% fewer pair hypotheses** than exhaustive search (31 versus 325), with **52 passing tests**.
+- Developed calibrated logistic/XGBoost convergence filters and a cost-aware multi-pair backtester; in a **209-session 2026 holdout**, a secondary probability-only filter reduced net loss by **2.30 percentage points** (−6.71% to −4.42%) and max drawdown by **2.15 percentage points** versus fixed-threshold trading.
 
-**Strategy Researcher**
+**Strategy-engineering alternative for the second bullet**
 
-- Engineered a reproducible multi-pair backtester with delayed fills, asset-netted turnover, borrow, liquidity and exposure caps; validated chronology and accounting with 52 automated tests.
-- Compared exhaustive, category and PCA–OPTICS discovery with distance/correlation controls; 2025 formation produced 33 nominal exhaustive pairs from 325 tests, but none survived BH/BY correction.
+- Engineered next-session execution, asset-netted turnover, borrow charges, liquidity and exposure caps for overlapping ETF pairs; evaluated **90 final strategy runs** across discovery, model and policy combinations with **52 passing tests**.
 
-**Balanced for either track**
-
-- Designed a chronological ETF pairs-trading experiment from raw-data checksums through model calibration and a frozen 2026 holdout, preserving negative results and generated figures for audit.
-- Implemented convergence and finite-horizon non-convergence risk models plus a causal CUSUM veto; found the combined rule placed zero held-out trades and documented why no risk-adjusted alpha was established.
-
-Use one or two bullets only if space is scarce. The strongest story is rigorous falsification and engineering, not exceptional returns. Review the [35+ interview questions](interview_notes.md) before discussing any metric.
+The first bullet's 90% figure is candidate-screen reduction, **not** a claim that clustering improved pair quality. The second bullet's smaller loss is a **secondary, unadjusted comparison**; both portfolios lost money, and the prespecified primary combined veto made zero trades. Do not rephrase it as a profitable alpha, statistically significant improvement or successful primary hypothesis. The engineering alternative is safer if the resume cannot accommodate that context. Review the [47 interview questions](interview_notes.md) before discussing any metric.
