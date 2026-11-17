@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+data/raw/*
+data/processed/*
+artifacts/*
+!artifacts/README.md
+reports/runs/*/models/
+reports/runs/*/events.parquet
+reports/runs/*/predictions.parquet
+reports/runs/*/asset_positions.parquet
+reports/runs/*/pair_paths.parquet
+.cache/

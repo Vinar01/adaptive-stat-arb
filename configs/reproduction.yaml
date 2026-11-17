@@ -1,0 +1,31 @@
+name: author_daily_methodological_reproduction
+dataset: data/processed/intraday_etfs_daily.parquet
+formation_start: '2012-01-01'
+formation_end: '2014-12-31'
+test_start: '2015-01-01'
+test_end: '2015-12-31'
+methods: [exhaustive, sector, optics]
+discovery:
+  formation_bars: 756
+  formulation: level
+  coint_alpha: 0.01
+  multiple_testing: none
+  min_half_life: 1
+  max_half_life: 252
+  min_crossings: 36
+  filter_hurst: true
+  test_lag: 1
+  n_components: 5
+  pca_representation: author_code
+  min_samples: 3
+  max_eps: 2.0
+  xi: 0.05
+trading:
+  entry_z: 2.0
+  exit_z: 0.0
+  stop_z: 1000000.0
+  horizon: 252
+  commission_bps: 8.0
+  slippage_bps: 20.0
+  borrow_rate: 0.01
+  financing_rate: 0.0

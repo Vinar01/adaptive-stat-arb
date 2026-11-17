@@ -1,0 +1,63 @@
+name: daily_etf_study_v1
+dataset: data/processed/yahoo_20261118.parquet
+seed: 17
+seeds: [17, 41, 73]
+formation_start_year: 2012
+formation_end_year: 2025
+methods: [exhaustive, sector, optics, distance, correlation]
+min_dollar_volume: 1000000
+exclude_assets: [SPY]
+discovery:
+  formation_bars: 504
+  formulation: log
+  coint_alpha: 0.05
+  multiple_testing: none
+  min_half_life: 2
+  max_half_life: 126
+  min_crossings: 4
+  filter_hurst: false
+  test_lag: 1
+  n_components: 5
+  pca_representation: standardized_returns
+  min_samples: 3
+  max_eps: 2.0
+  xi: 0.05
+  preselect_pairs: 100
+max_selected_pairs: 20
+trading:
+  entry_z: 2.0
+  exit_z: 0.0
+  stop_z: 4.0
+  horizon: 20
+  commission_bps: 1.0
+  slippage_bps: 4.0
+  borrow_rate: 0.02
+  financing_rate: 0.0
+portfolio:
+  initial_capital: 1000000
+  pair_fraction: 0.10
+  max_gross: 1.0
+  max_asset: 0.25
+  max_net: 0.30
+  max_pairs: 10
+  max_adv_fraction: 0.01
+models: [constant, logistic, weighted_logistic, xgboost, shuffled_xgboost]
+policies: [threshold, probability, risk, combined, probability_sizing, cusum, regression, random]
+p_min: 0.55
+risk_max: 0.60
+embargo_days: 5
+evaluation:
+  development_years: [2020, 2021, 2022]
+  final_start: '2024-01-01'
+  final_end: '2025-12-31'
+  calibration_start: '2023-01-01'
+  calibration_end: '2024-01-01'
+  train_end: '2023-01-01'
+bootstrap:
+  block: 20
+  repetitions: 1000
+cost_scenarios:
+  - {name: low, commission_bps: 0.0, slippage_bps: 1.0, borrow_rate: 0.01}
+  - {name: base, commission_bps: 1.0, slippage_bps: 4.0, borrow_rate: 0.02}
+  - {name: stressed, commission_bps: 3.0, slippage_bps: 12.0, borrow_rate: 0.05}
+  - {name: thesis_cost, commission_bps: 8.0, slippage_bps: 20.0, borrow_rate: 0.01}

@@ -1,0 +1,13 @@
+{
+  "GLD": "precious_metals", "IAU": "precious_metals", "SLV": "precious_metals",
+  "GDX": "miners", "GDXJ": "miners", "XME": "miners",
+  "XLE": "energy_equity", "VDE": "energy_equity", "IYE": "energy_equity",
+  "IXC": "energy_equity", "XOP": "energy_equity", "IEO": "energy_equity",
+  "OIH": "energy_services", "XES": "energy_services", "IEZ": "energy_services",
+  "PXE": "energy_equity", "PXI": "energy_equity", "PXJ": "energy_services",
+  "FCG": "energy_equity", "FXN": "energy_equity",
+  "DBA": "agriculture", "DBC": "broad_commodity", "DBB": "industrial_metals",
+  "DBO": "energy_commodity", "DBE": "energy_commodity", "USO": "energy_commodity",
+  "UNG": "energy_commodity", "PHO": "water", "FIW": "water", "CGW": "water",
+  "SPY": "market_reference"
+}
