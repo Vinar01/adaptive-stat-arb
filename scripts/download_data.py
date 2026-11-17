@@ -3,9 +3,9 @@ from __future__ import annotations
 
 import argparse
 import json
-from datetime import datetime, timezone
-from pathlib import Path
 import time
+from datetime import UTC, datetime
+from pathlib import Path
 
 import requests
 
@@ -16,12 +16,13 @@ from adaptive_stat_arb.data import process_yahoo
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--snapshot", default="yahoo_20261118")
+    parser.add_argument("--end", default="2026-01-01", help="Exclusive UTC endpoint YYYY-MM-DD")
     args = parser.parse_args()
     categories = json.loads(Path("configs/universe.json").read_text())
     folder = Path("data/raw") / args.snapshot
     folder.mkdir(parents=True, exist_ok=True)
-    start = int(datetime(2008, 1, 1, tzinfo=timezone.utc).timestamp())
-    end = int(datetime(2026, 1, 1, tzinfo=timezone.utc).timestamp())
+    start = int(datetime(2008, 1, 1, tzinfo=UTC).timestamp())
+    end = int(datetime.fromisoformat(args.end).replace(tzinfo=UTC).timestamp())
     sources = []
     for asset in categories:
         path = folder / f"{asset}.json"
@@ -39,7 +40,7 @@ def main() -> None:
         sources.append({"asset": asset, "url": url, "params": params, "sha256": sha256(path)})
         print(asset, path.stat().st_size, flush=True)
     write_json(folder / "../" / f"{args.snapshot}_download_manifest.json",
-               {"downloaded_utc": datetime.now(timezone.utc).isoformat(), "sources": sources})
+               {"downloaded_utc": datetime.now(UTC).isoformat(), "sources": sources})
     output = Path("data/processed") / f"{args.snapshot}.parquet"
     if not output.exists():
         process_yahoo(folder, categories, output)

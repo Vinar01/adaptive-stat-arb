@@ -82,7 +82,7 @@ def fit_pair(prices: pd.DataFrame, a: str, b: str, formulation: str = "log",
     if np.std(s) < 1e-10:
         raise ValueError("Numerically identical assets are not distinct opportunities")
     p = coint(y, x, trend="c", maxlag=test_lag, autolag=None)[1]
-    adf = adfuller(s, maxlag=test_lag, autolag=None)[1]
+    adf = adfuller(s, maxlag=test_lag, autolag=None, result_object=False)[1]
     ou = ou_diagnostics(s)
     crosses = int(np.sum(np.diff(np.sign(s - s.mean())) != 0))
     return Pair(a, b, float(beta), float(intercept), float(s.mean()),

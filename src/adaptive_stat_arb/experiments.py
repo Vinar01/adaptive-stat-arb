@@ -1,8 +1,6 @@
 """Experiment orchestration. Every stage produces explicit, inspectable artifacts."""
 from __future__ import annotations
 
-from dataclasses import asdict, replace
-import hashlib
 import json
 from pathlib import Path
 from time import perf_counter
@@ -16,8 +14,12 @@ from .audit import manifest, sha256, write_json
 from .backtest import PortfolioRules, simulate
 from .data import load_market
 from .discovery import discover, fit_pair
-from .evaluation import (calibration_buckets, paired_block_bootstrap,
-                         prediction_metrics, trading_metrics)
+from .evaluation import (
+    calibration_buckets,
+    paired_block_bootstrap,
+    prediction_metrics,
+    trading_metrics,
+)
 from .features import FEATURES
 from .labels import TradingRules, make_events
 from .models import classifier, decisions, historical_split, payoff_model
@@ -93,6 +95,14 @@ def train_predict(pool: pd.DataFrame, target: pd.DataFrame, split: dict, config:
     pred = target.copy()
     pred["probability"] = model.predict(target)
     pred["risk_probability"] = risk.predict(target)
+    if config.get("decision_calibration", {}).get("method") == "historical_quantile":
+        q = config["decision_calibration"]
+        probability_cutoff = float(np.quantile(model.predict(calibration), q["probability_quantile"]))
+        risk_cutoff = float(np.quantile(risk.predict(calibration), q["risk_quantile"]))
+    else:
+        probability_cutoff, risk_cutoff = config["p_min"], config["risk_max"]
+    pred["probability_cutoff"] = probability_cutoff
+    pred["risk_cutoff"] = risk_cutoff
     pred["payoff_prediction"] = reg.predict(target[FEATURES])
     success_mean = train.loc[train.success == 1, "net_payoff"].mean()
     failure_mean = train.loc[train.success == 0, "net_payoff"].mean()
@@ -104,6 +114,7 @@ def train_predict(pool: pd.DataFrame, target: pd.DataFrame, split: dict, config:
              "test_start": split["test_start"], "success_net_mean": success_mean,
              "failure_net_mean": failure_mean, "train_pairs": train.pair_id.nunique(),
              "model": model_name, "seed": seed}
+    audit.update({"probability_cutoff": probability_cutoff, "risk_cutoff": risk_cutoff})
     pred["pair_seen_in_training"] = pred.pair_id.isin(set(train.pair_id))
     return pred, audit
 
@@ -125,7 +136,7 @@ def evaluate(config: dict, prepared: Path, output: Path, phase: str) -> None:
     market_returns = market.close.SPY.pct_change(fill_method=None)
     dollar_volume = market.raw_close * market.volume
     write_json(output / "manifest.json", {**manifest(config, Path(config["dataset"])), "phase": phase,
-                "preregistration_sha256": sha256("docs/experiment_preregistration.md"),
+                "preregistration_sha256": sha256(config.get("preregistration", "docs/experiment_preregistration.md")),
                 "prepared_event_sha256": sha256(prepared / "events.parquet"), "status": "running"})
     if phase == "development":
         splits = [{"label": str(year), "train_end": f"{year-1}-01-01",
@@ -174,7 +185,8 @@ def evaluate(config: dict, prepared: Path, output: Path, phase: str) -> None:
                     reference = None
                     reference_path = output / f"daily_{split['label']}_{method}_logistic_{config['seed']}_threshold.csv"
                     for policy in policies:
-                        signals = decisions(subset, policy, config["p_min"], config["risk_max"])
+                        signals = decisions(subset, policy,
+                            float(subset.probability_cutoff.iloc[0]), float(subset.risk_cutoff.iloc[0]))
                         try:
                             result = simulate(market.close, signals, start, end, rules, portfolio,
                                               dollar_volume, market.categories)

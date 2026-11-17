@@ -6,7 +6,7 @@ import importlib.metadata
 import json
 import platform
 import subprocess
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -54,7 +54,7 @@ def write_json(path: str | Path, value: Any) -> None:
 
 def manifest(config: dict, dataset: Path) -> dict:
     def git(*args: str) -> str:
-        p = subprocess.run(["git", *args], capture_output=True, text=True)
+        p = subprocess.run(["git", *args], capture_output=True, text=True, check=False)
         return p.stdout.strip() if p.returncode == 0 else "uncommitted"
     versions = {}
     for package in ("numpy", "pandas", "scipy", "scikit-learn", "statsmodels", "xgboost", "torch"):
@@ -62,7 +62,7 @@ def manifest(config: dict, dataset: Path) -> dict:
             versions[package] = importlib.metadata.version(package)
         except importlib.metadata.PackageNotFoundError:
             versions[package] = "not installed"
-    return {"created_utc": datetime.now(timezone.utc).isoformat(), "config": config,
+    return {"created_utc": datetime.now(UTC).isoformat(), "config": config,
             "dataset": str(dataset), "dataset_sha256": sha256(dataset),
             "code_sha256": source_digest(), "git_commit": git("rev-parse", "HEAD"),
             "git_dirty": bool(git("status", "--porcelain")), "versions": versions,

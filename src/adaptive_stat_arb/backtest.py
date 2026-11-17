@@ -190,7 +190,11 @@ def simulate(prices: pd.DataFrame, signals: pd.DataFrame, start: pd.Timestamp,
                 or max(abs(exposure)) > portfolio.max_asset * new_equity * 1.05):
             pending_exits.update({key: "risk_reduction" for key in active})
         for event in signals_by_day.get(stamp, []):
-            if event.get("accept", True):
+            if stamp == dates[-1]:
+                decisions.append({"event_id": event["event_id"], "signal_time": stamp,
+                                  "execution_time": pd.NaT, "filled": False,
+                                  "reason": "no_future_execution_session"})
+            elif event.get("accept", True):
                 pending_entries.append(event)
             else:
                 decisions.append({"event_id": event["event_id"], "signal_time": stamp,

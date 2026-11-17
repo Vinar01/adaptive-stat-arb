@@ -31,7 +31,7 @@ class MarketData:
 
 def validate_panel(data: pd.DataFrame) -> None:
     if not isinstance(data.index, pd.DatetimeIndex):
-        raise ValueError("DatetimeIndex required")
+        raise TypeError("DatetimeIndex required")
     if not data.index.is_monotonic_increasing or data.index.has_duplicates:
         raise ValueError("Timestamps must be strictly increasing and unique")
     if data.columns.has_duplicates:

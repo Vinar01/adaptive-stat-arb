@@ -6,7 +6,7 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from .discovery import Pair, ou_diagnostics
+from .discovery import Pair
 
 FEATURES = ["abs_z", "signed_trend", "variance_ratio", "half_life", "half_life_change",
             "beta_instability", "correlation", "correlation_change", "spread_autocorr",
