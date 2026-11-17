@@ -1,0 +1,1328 @@
+[
+  {
+    "annual_mean_difference": 0.02700229073044599,
+    "block_sessions": 20,
+    "delta_sharpe": 0.24879936299179573,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.025606474359883124,
+      0.08865576672617215
+    ],
+    "name": "2020_exhaustive_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.8172860839467702,
+      2.26985358565562
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04016192141579649,
+    "block_sessions": 20,
+    "delta_sharpe": 0.2485258985100931,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.005680889515594866,
+      0.09879762149263989
+    ],
+    "name": "2020_exhaustive_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.8180553517966311,
+      2.268246237579223
+    ]
+  },
+  {
+    "annual_mean_difference": 0.006847601456978706,
+    "block_sessions": 20,
+    "delta_sharpe": -0.15866750307180122,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.016406964649574543,
+      0.0364609544500699
+    ],
+    "name": "2020_exhaustive_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.0681024916872652,
+      1.4766047364606716
+    ]
+  },
+  {
+    "annual_mean_difference": 0.02700229073044599,
+    "block_sessions": 20,
+    "delta_sharpe": 0.24879936299179573,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.025606474359883124,
+      0.08865576672617215
+    ],
+    "name": "2020_distance_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.8172860839467702,
+      2.26985358565562
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04016192141579649,
+    "block_sessions": 20,
+    "delta_sharpe": 0.2485258985100931,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.005680889515594866,
+      0.09879762149263989
+    ],
+    "name": "2020_distance_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.8180553517966311,
+      2.268246237579223
+    ]
+  },
+  {
+    "annual_mean_difference": 0.006847601456978706,
+    "block_sessions": 20,
+    "delta_sharpe": -0.15866750307180122,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.016406964649574543,
+      0.0364609544500699
+    ],
+    "name": "2020_distance_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.0681024916872652,
+      1.4766047364606716
+    ]
+  },
+  {
+    "annual_mean_difference": 0.022835137753883416,
+    "block_sessions": 20,
+    "delta_sharpe": 0.11042367885474436,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.025961586577655293,
+      0.0808091499715368
+    ],
+    "name": "2020_correlation_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.8430708769883937,
+      2.1259831152144653
+    ]
+  },
+  {
+    "annual_mean_difference": 0.03599476843923392,
+    "block_sessions": 20,
+    "delta_sharpe": 0.11015021437304173,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.005949156879103441,
+      0.08839414367913906
+    ],
+    "name": "2020_correlation_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.8435686931503332,
+      2.124273074604061
+    ]
+  },
+  {
+    "annual_mean_difference": 0.006847601456978263,
+    "block_sessions": 20,
+    "delta_sharpe": -0.12592708715590262,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.016406964649574432,
+      0.03646095445007089
+    ],
+    "name": "2020_correlation_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.0608713420208675,
+      1.5995403973771654
+    ]
+  },
+  {
+    "annual_mean_difference": 0.030796172439370457,
+    "block_sessions": 20,
+    "delta_sharpe": 0.7079798091192642,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.01871039085996866,
+      0.08985867504073485
+    ],
+    "name": "2020_exhaustive_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.3142381636210012,
+      2.6096215049898075
+    ]
+  },
+  {
+    "annual_mean_difference": 0.030796172439370457,
+    "block_sessions": 20,
+    "delta_sharpe": 0.7079798091192642,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.01871039085996866,
+      0.08985867504073485
+    ],
+    "name": "2020_distance_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.3142381636210012,
+      2.6096215049898075
+    ]
+  },
+  {
+    "annual_mean_difference": 0.026629019462807886,
+    "block_sessions": 20,
+    "delta_sharpe": 0.5696041249822128,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.01871039085997019,
+      0.08229783737483902
+    ],
+    "name": "2020_correlation_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -1.352525462577742,
+      2.4470256139916273
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04162104910496915,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.003503850727274995,
+      0.10068355170633354
+    ],
+    "name": "2020_exhaustive_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04162104910496915,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.003503850727274995,
+      0.10068355170633354
+    ],
+    "name": "2020_distance_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.03745389612840658,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.004460606454929483,
+      0.08953650907251884
+    ],
+    "name": "2020_correlation_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.02282367726484471,
+    "block_sessions": 20,
+    "delta_sharpe": -0.16571392419803677,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.028678459102204113,
+      0.0822067311816279
+    ],
+    "name": "2020_exhaustive_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -2.1130517308311223,
+      2.3233188163396528
+    ]
+  },
+  {
+    "annual_mean_difference": 0.02282367726484471,
+    "block_sessions": 20,
+    "delta_sharpe": -0.16571392419803677,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.028678459102204113,
+      0.0822067311816279
+    ],
+    "name": "2020_distance_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -2.1130517308311223,
+      2.3233188163396528
+    ]
+  },
+  {
+    "annual_mean_difference": 0.018656524288282135,
+    "block_sessions": 20,
+    "delta_sharpe": -0.30408960833508814,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.02914668705220041,
+      0.07373976850709897
+    ],
+    "name": "2020_correlation_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      -2.1739602285175845,
+      2.0846283539086357
+    ]
+  },
+  {
+    "annual_mean_difference": -0.0014586839895781578,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03636384840055944,
+      0.03223396830060507
+    ],
+    "name": "2021_exhaustive_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.0014586839895781578,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03636384840055944,
+      0.03223396830060507
+    ],
+    "name": "2021_exhaustive_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2021_exhaustive_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": 0.005148838206618822,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0001057861252553693,
+      0.011982171639475306
+    ],
+    "name": "2021_sector_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.005148838206618822,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0001057861252553693,
+      0.011982171639475306
+    ],
+    "name": "2021_sector_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2021_sector_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": -0.009291437622287568,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03968390272845402,
+      0.01807469041574418
+    ],
+    "name": "2021_optics_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.009291437622287568,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03968390272845402,
+      0.01807469041574418
+    ],
+    "name": "2021_optics_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2021_optics_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": -0.005601718459936733,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.026764156466054158,
+      0.014346292670404787
+    ],
+    "name": "2021_distance_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.005601718459936733,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.026764156466054158,
+      0.014346292670404787
+    ],
+    "name": "2021_distance_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2021_distance_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": -0.01012889464448441,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.037192098203690516,
+      0.014283521655012359
+    ],
+    "name": "2021_correlation_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.01012889464448441,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.037192098203690516,
+      0.014283521655012359
+    ],
+    "name": "2021_correlation_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2021_correlation_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": -0.0014586839895781578,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03636384840055944,
+      0.03223396830060507
+    ],
+    "name": "2021_exhaustive_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.005148838206618822,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0001057861252553693,
+      0.011982171639475306
+    ],
+    "name": "2021_sector_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.009291437622287568,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03968390272845402,
+      0.01807469041574418
+    ],
+    "name": "2021_optics_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.005601718459936733,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.026764156466054158,
+      0.014346292670404787
+    ],
+    "name": "2021_distance_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.01012889464448441,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.037192098203690516,
+      0.014283521655012359
+    ],
+    "name": "2021_correlation_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.0014586839895781578,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03636384840055944,
+      0.03223396830060507
+    ],
+    "name": "2021_exhaustive_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.005148838206618822,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0001057861252553693,
+      0.011982171639475306
+    ],
+    "name": "2021_sector_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.009291437622287568,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03968390272845402,
+      0.01807469041574418
+    ],
+    "name": "2021_optics_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.005601718459936733,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.026764156466054158,
+      0.014346292670404787
+    ],
+    "name": "2021_distance_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.01012889464448441,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.037192098203690516,
+      0.014283521655012359
+    ],
+    "name": "2021_correlation_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.0014586839895781578,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03636384840055944,
+      0.03223396830060507
+    ],
+    "name": "2021_exhaustive_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.005148838206618822,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0001057861252553693,
+      0.011982171639475306
+    ],
+    "name": "2021_sector_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.009291437622287568,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.03968390272845402,
+      0.01807469041574418
+    ],
+    "name": "2021_optics_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.005601718459936733,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.026764156466054158,
+      0.014346292670404787
+    ],
+    "name": "2021_distance_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": -0.01012889464448441,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.037192098203690516,
+      0.014283521655012359
+    ],
+    "name": "2021_correlation_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04078433023449869,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.007587239452777074,
+      0.08787689614653739
+    ],
+    "name": "2022_exhaustive_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04078433023449869,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.007587239452777074,
+      0.08787689614653739
+    ],
+    "name": "2022_exhaustive_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2022_exhaustive_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": 0.011469115215869163,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -6.227603351854078e-05,
+      0.0242737719654176
+    ],
+    "name": "2022_sector_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.011469115215869163,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -6.227603351854078e-05,
+      0.0242737719654176
+    ],
+    "name": "2022_sector_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2022_sector_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": 0.015098828968404329,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0003616777514559099,
+      0.031495352786817685
+    ],
+    "name": "2022_optics_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.015098828968404329,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0003616777514559099,
+      0.031495352786817685
+    ],
+    "name": "2022_optics_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2022_optics_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": 0.028419216027581518,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.004535845432163618,
+      0.07111915927259982
+    ],
+    "name": "2022_distance_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.028419216027581518,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.004535845432163618,
+      0.07111915927259982
+    ],
+    "name": "2022_distance_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2022_distance_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": 0.016983106106319895,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0033411686488714213,
+      0.030954254354746386
+    ],
+    "name": "2022_correlation_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.016983106106319895,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0033411686488714213,
+      0.030954254354746386
+    ],
+    "name": "2022_correlation_logistic_17_probability_sizing",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.0,
+    "block_sessions": 20,
+    "delta_sharpe": 0.0,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0,
+      0.0
+    ],
+    "name": "2022_correlation_logistic_17_cusum",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04078433023449869,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.007587239452777074,
+      0.08787689614653739
+    ],
+    "name": "2022_exhaustive_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.011469115215869163,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -6.227603351854078e-05,
+      0.0242737719654176
+    ],
+    "name": "2022_sector_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.015098828968404329,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0003616777514559099,
+      0.031495352786817685
+    ],
+    "name": "2022_optics_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.028419216027581518,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.004535845432163618,
+      0.07111915927259982
+    ],
+    "name": "2022_distance_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.016983106106319895,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0033411686488714213,
+      0.030954254354746386
+    ],
+    "name": "2022_correlation_weighted_logistic_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04078433023449869,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.007587239452777074,
+      0.08787689614653739
+    ],
+    "name": "2022_exhaustive_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.011469115215869163,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -6.227603351854078e-05,
+      0.0242737719654176
+    ],
+    "name": "2022_sector_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.015098828968404329,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0003616777514559099,
+      0.031495352786817685
+    ],
+    "name": "2022_optics_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.028419216027581518,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.004535845432163618,
+      0.07111915927259982
+    ],
+    "name": "2022_distance_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.016983106106319895,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0033411686488714213,
+      0.030954254354746386
+    ],
+    "name": "2022_correlation_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.04078433023449869,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.007587239452777074,
+      0.08787689614653739
+    ],
+    "name": "2022_exhaustive_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.011469115215869163,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -6.227603351854078e-05,
+      0.0242737719654176
+    ],
+    "name": "2022_sector_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.015098828968404329,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.0003616777514559099,
+      0.031495352786817685
+    ],
+    "name": "2022_optics_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.028419216027581518,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      -0.004535845432163618,
+      0.07111915927259982
+    ],
+    "name": "2022_distance_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  },
+  {
+    "annual_mean_difference": 0.016983106106319895,
+    "block_sessions": 20,
+    "delta_sharpe": null,
+    "interpretation": "Exploratory paired CI; not adjusted for configuration selection",
+    "mean_difference_ci95": [
+      0.0033411686488714213,
+      0.030954254354746386
+    ],
+    "name": "2022_correlation_shuffled_xgboost_17_combined",
+    "repetitions": 1000,
+    "seed": 17,
+    "sharpe_ci95": [
+      null,
+      null
+    ]
+  }
+]

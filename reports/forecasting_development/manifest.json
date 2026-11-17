@@ -1,0 +1,51 @@
+{
+  "code_sha256": "de24267713a033266c54a1209a6d20db3c4e6514a8817333ed22afc63ababc4a",
+  "config": {
+    "asset_pair": "GLD/IAU",
+    "formation": "2017-2018",
+    "seed": 17,
+    "test": "2020",
+    "validation": "2019",
+    "window": 24
+  },
+  "created_utc": "2026-11-17T19:28:25.124391+00:00",
+  "dataset": "data/processed/yahoo_20261118.parquet",
+  "dataset_sha256": "3753cef8a77868ccc142f51a4234ec93552618162098443d666e6bf658a4bf6e",
+  "git_commit": "0ee5dc81cec017e5ff820c81f26573ad273a4960",
+  "git_dirty": true,
+  "note": "Point forecasting only; no trade or return claim from this experiment",
+  "pair": {
+    "a": "GLD",
+    "b": "IAU",
+    "beta": 0.9997820977621541,
+    "coint_p": 5.083133911526418e-05
+  },
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.12.14",
+  "training": [
+    {
+      "epochs": 30,
+      "final_training_loss": 0.33565936237573624,
+      "horizon": 1,
+      "model": "LSTM_1",
+      "seed": 17
+    },
+    {
+      "epochs": 30,
+      "final_training_loss": 0.3438428044319153,
+      "horizon": 3,
+      "model": "encoder_decoder_3",
+      "seed": 17
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "torch": "2.15.0",
+    "xgboost": "3.4.1"
+  }
+}

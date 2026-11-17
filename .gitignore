@@ -6,6 +6,7 @@ __pycache__/
 .DS_Store
 data/raw/*
 data/processed/*
+data/metadata/*
 artifacts/*
 !artifacts/README.md
 reports/runs/*/models/
@@ -13,4 +14,16 @@ reports/runs/*/events.parquet
 reports/runs/*/predictions.parquet
 reports/runs/*/asset_positions.parquet
 reports/runs/*/pair_paths.parquet
+reports/runs/*/daily_*.csv
+reports/runs/*/trades_*.csv
+reports/runs/*/decisions_*.csv
+reports/runs/*/buckets_*.csv
+reports/runs/*/positions_*.parquet
+reports/reproduction/events_*.parquet
+reports/reproduction/daily_*.csv
+reports/reproduction/trades_*.csv
+reports/reproduction/decisions_*.csv
+reports/reproduction/pair_tests_*.csv
+reports/forecasting_development/*.pt
+reports/forecasting_development/predictions.csv
 .cache/

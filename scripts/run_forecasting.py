@@ -1,7 +1,6 @@
 """Development-only forecast comparison on a real ETF spread (no test-period tuning)."""
 from __future__ import annotations
 
-import json
 from pathlib import Path
 
 import numpy as np

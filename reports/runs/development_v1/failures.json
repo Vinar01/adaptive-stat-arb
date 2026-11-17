@@ -1,0 +1,62 @@
+[
+  {
+    "method": "sector",
+    "model": "constant",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "optics",
+    "model": "constant",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "sector",
+    "model": "logistic",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "optics",
+    "model": "logistic",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "sector",
+    "model": "weighted_logistic",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "optics",
+    "model": "weighted_logistic",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "sector",
+    "model": "xgboost",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "optics",
+    "model": "xgboost",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "sector",
+    "model": "shuffled_xgboost",
+    "split": "2020",
+    "status": "no_entry_events"
+  },
+  {
+    "method": "optics",
+    "model": "shuffled_xgboost",
+    "split": "2020",
+    "status": "no_entry_events"
+  }
+]

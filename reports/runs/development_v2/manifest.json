@@ -1,0 +1,154 @@
+{
+  "code_sha256": "de24267713a033266c54a1209a6d20db3c4e6514a8817333ed22afc63ababc4a",
+  "config": {
+    "bootstrap": {
+      "block": 20,
+      "repetitions": 1000
+    },
+    "cost_scenarios": [
+      {
+        "borrow_rate": 0.01,
+        "commission_bps": 0.0,
+        "name": "low",
+        "slippage_bps": 1.0
+      },
+      {
+        "borrow_rate": 0.02,
+        "commission_bps": 1.0,
+        "name": "base",
+        "slippage_bps": 4.0
+      },
+      {
+        "borrow_rate": 0.05,
+        "commission_bps": 3.0,
+        "name": "stressed",
+        "slippage_bps": 12.0
+      },
+      {
+        "borrow_rate": 0.01,
+        "commission_bps": 8.0,
+        "name": "thesis_cost",
+        "slippage_bps": 20.0
+      }
+    ],
+    "dataset": "data/processed/yahoo_20261118.parquet",
+    "decision_calibration": {
+      "method": "historical_quantile",
+      "probability_quantile": 0.75,
+      "risk_quantile": 0.25
+    },
+    "discovery": {
+      "coint_alpha": 0.05,
+      "filter_hurst": false,
+      "formation_bars": 504,
+      "formulation": "log",
+      "max_eps": 2.0,
+      "max_half_life": 126,
+      "min_crossings": 4,
+      "min_half_life": 2,
+      "min_samples": 3,
+      "multiple_testing": "none",
+      "n_components": 5,
+      "pca_representation": "standardized_returns",
+      "preselect_pairs": 100,
+      "test_lag": 1,
+      "xi": 0.05
+    },
+    "embargo_days": 5,
+    "evaluation": {
+      "calibration_end": "2024-01-01",
+      "calibration_start": "2023-01-01",
+      "development_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "final_end": "2025-12-31",
+      "final_start": "2024-01-01",
+      "train_end": "2023-01-01"
+    },
+    "exclude_assets": [
+      "SPY"
+    ],
+    "formation_end_year": 2025,
+    "formation_start_year": 2012,
+    "max_selected_pairs": 20,
+    "methods": [
+      "exhaustive",
+      "sector",
+      "optics",
+      "distance",
+      "correlation"
+    ],
+    "min_dollar_volume": 1000000,
+    "models": [
+      "constant",
+      "logistic",
+      "weighted_logistic",
+      "xgboost",
+      "shuffled_xgboost"
+    ],
+    "name": "daily_etf_study_v2",
+    "p_min": 0.55,
+    "policies": [
+      "threshold",
+      "probability",
+      "risk",
+      "combined",
+      "probability_sizing",
+      "cusum",
+      "regression",
+      "random"
+    ],
+    "portfolio": {
+      "initial_capital": 1000000,
+      "max_adv_fraction": 0.01,
+      "max_asset": 0.25,
+      "max_gross": 1.0,
+      "max_net": 0.3,
+      "max_pairs": 10,
+      "pair_fraction": 0.1
+    },
+    "preregistration": "docs/experiment_preregistration_v2.md",
+    "risk_max": 0.6,
+    "seed": 17,
+    "seeds": [
+      17,
+      41,
+      73
+    ],
+    "trading": {
+      "borrow_rate": 0.02,
+      "commission_bps": 1.0,
+      "entry_z": 2.0,
+      "exit_z": 1.0,
+      "financing_rate": 0.0,
+      "horizon": 20,
+      "slippage_bps": 4.0,
+      "stop_z": 4.0
+    }
+  },
+  "created_utc": "2026-11-17T19:28:33.293981+00:00",
+  "dataset": "data/processed/yahoo_20261118.parquet",
+  "dataset_sha256": "3753cef8a77868ccc142f51a4234ec93552618162098443d666e6bf658a4bf6e",
+  "failures": 10,
+  "git_commit": "0ee5dc81cec017e5ff820c81f26573ad273a4960",
+  "git_dirty": true,
+  "phase": "development",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "prepared_event_sha256": "d8c24658633f436bedd135eb9f86a401f5d929b75b0b1f2beb8cf13adc35eb7a",
+  "preregistration_sha256": "7a007ddcc554dd584f9db0d23763be44a7b7732e03b66f4d20e66c961ce87609",
+  "processor": "arm",
+  "python": "3.12.14",
+  "status": "complete_with_failures",
+  "strategy_runs": 208,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "torch": "2.15.0",
+    "xgboost": "3.4.1"
+  }
+}

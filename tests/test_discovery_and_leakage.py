@@ -1,11 +1,16 @@
-from dataclasses import asdict
 
 import numpy as np
 import pandas as pd
 import pytest
 
 from adaptive_stat_arb.data import MarketData, validate_panel
-from adaptive_stat_arb.discovery import candidate_pairs, cluster_assets, discover, fit_pair, ou_diagnostics
+from adaptive_stat_arb.discovery import (
+    candidate_pairs,
+    cluster_assets,
+    discover,
+    fit_pair,
+    ou_diagnostics,
+)
 from adaptive_stat_arb.features import CUSUM, causal_features
 
 
@@ -78,7 +83,7 @@ def test_price_validation(prices, problem):
 
 def test_missing_prices_are_not_filled(prices):
     prices.iloc[400, 0] = np.nan
-    _, table, diag = discover(prices, prices.index[503], "exhaustive", {}, {})
+    _, _, diag = discover(prices, prices.index[503], "exhaustive", {}, {})
     assert "A" not in diag["assets"]
     with pytest.raises(ValueError):
         fit_pair(prices.iloc[:504], "A", "B")
