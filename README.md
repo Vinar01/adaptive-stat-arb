@@ -38,6 +38,7 @@ Among 50 mature exhaustive candidate events, five reached a profitable target. L
 - [`tests/`](tests/) — 52 passing data, leakage, label, model, CUSUM and accounting checks.
 - [`reports/`](reports/) — committed compact result tables and 14 figures; detailed local ledgers/models are excluded from Git.
 - [`docs/research_report.md`](docs/research_report.md) — research question, econometrics, evidence, failure analysis and references; [`docs/original_research_analysis.md`](docs/original_research_analysis.md) records what was actually inspected.
+- [`docs/complete_project_record.md`](docs/complete_project_record.md) — standalone, detailed record of the source study, implementation, experimental history, all major results and limitations.
 
 ## Data and reproducibility
 
