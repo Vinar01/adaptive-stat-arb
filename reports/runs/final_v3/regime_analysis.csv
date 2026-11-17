@@ -1,0 +1,13 @@
+policy,regime,sessions,sum_daily_return,mean_daily_return,note
+threshold,low,90,-0.024551809440661154,-0.00027279788267401284,Conditional daily contributions; not a standalone regime strategy
+threshold,middle,82,-0.04541378751849068,-0.0005538266770547644,Conditional daily contributions; not a standalone regime strategy
+threshold,high,37,0.0009541424125152353,2.5787632770682035e-05,Conditional daily contributions; not a standalone regime strategy
+probability,low,90,-0.0250525234428276,-0.00027836137158697335,Conditional daily contributions; not a standalone regime strategy
+probability,middle,82,-0.021212951916791734,-0.0002586945355706309,Conditional daily contributions; not a standalone regime strategy
+probability,high,37,0.0013588973315726838,3.672695490736983e-05,Conditional daily contributions; not a standalone regime strategy
+risk,low,90,0.0004644025264654017,5.1600280718377965e-06,Conditional daily contributions; not a standalone regime strategy
+risk,middle,82,0.0001004221233574798,1.2246600409448756e-06,Conditional daily contributions; not a standalone regime strategy
+risk,high,37,0.0,0.0,Conditional daily contributions; not a standalone regime strategy
+combined,low,90,0.0,0.0,Conditional daily contributions; not a standalone regime strategy
+combined,middle,82,0.0,0.0,Conditional daily contributions; not a standalone regime strategy
+combined,high,37,0.0,0.0,Conditional daily contributions; not a standalone regime strategy

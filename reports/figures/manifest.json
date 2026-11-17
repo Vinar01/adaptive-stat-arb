@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "b538855e29d26e411dac0c113aeec554e5c6af798973e8dfa83c750b8a015201",
+  "figures": {
+    "breakdown_risk.png": "7469d6e1b3d34900e600d90a023f43468af575b4007c0b4dfcf7b8405f4818f0",
+    "candidate_comparison.png": "d8a747db946fb06178aa10c4ab84f49dcaaef3b29253b3cbb5b494d81060c6ad",
+    "cost_sensitivity.png": "8c0a70e2f49a516096da153b18de9bc37a52e9852954acbcc98ee8dce8e158ed",
+    "equity_drawdown.png": "b0936e5a16dd22142f0df33a23bdafba4e8f9b4aa4927c9e6728ed98a38743ce",
+    "example_spread.png": "aa66bd05bdf764072cd36397cf0376a18dd538dcf08be74c54a544e3017ded9b",
+    "model_discrimination.png": "af5d449af5b452b9e49188e962b16308d0a6022dedab7c73f5df33d7645a49ce",
+    "net_sharpe_comparison.png": "95da17a512b9707e223665bae0a1a5495c924889c3fcba1103b708d4a0e5c3ff",
+    "optics_clusters.png": "3d0e07299d1b0f6c504c819db304dead1dad6c0e1b7ce6b51fe9e9b0f521843d",
+    "optics_reachability.png": "c202a899ff4656feffb61274372b5a3b0bfe8e3f4d760b9b8deed182fe82ca2b",
+    "pair_stability.png": "fc88b3a8ecd4427bcc9fce7b5e5a5f59585db74480f8b0c029dab95e33fa8be3",
+    "pca_explained_variance.png": "e3653bfc63db60b4f4b135271c776685b7ff0921472a5a3f86d62bb1f773266f",
+    "probability_calibration.png": "7355de37716ae1df1957a2b62825aafff9dda48b35a0065a56d2d7c24abf6288",
+    "regime_contributions.png": "fd2a7803eeb6c977e1756106002c33aa6ee3b33dfb255c7924cf6caee7e7194c",
+    "rejection_analysis.png": "9a257689592a2742a47937dc9aea882244df71720cf7ef50fd21e71fe8d55280"
+  },
+  "note": "Every plot reads empirical saved inputs; no synthetic result series",
+  "prepared_event_sha256": "0c7338401a33e61d8dedd2f9d8622b1af2a7818fa20ca6ddcc57a2ee55a9298a",
+  "source_run": "reports/runs/final_v3",
+  "source_run_manifest_sha256": "a37167acb1b4747f9dad32b37942dce574da48cbbd06f8a098f64ab2e81aafa3"
+}

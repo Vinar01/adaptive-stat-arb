@@ -1,0 +1,13 @@
+field,group,n,status,base_rate,brier,log_loss,roc_auc,pr_auc,precision,recall
+pair_seen_in_training,False,30,scored,0.06666666666666667,0.13883366466506575,0.46395886098652095,0.6964285714285714,0.16666666666666669,0.0,0.0
+pair_seen_in_training,True,20,scored,0.15,0.1649657442797992,0.5180449481256999,0.4901960784313725,0.21666666666666667,0.0,0.0
+category_a,broad_commodity,15,scored,0.0,0.11796534677102422,0.4207728146472469,,,0.0,0.0
+category_a,energy_commodity,3,too_few_events,,,,,,,
+category_a,energy_equity,29,scored,0.10344827586206896,0.15038128481344512,0.48786115179219264,0.6538461538461539,0.17370129870129872,0.0,0.0
+category_a,water,3,too_few_events,,,,,,,
+category_b,energy_commodity,3,too_few_events,,,,,,,
+category_b,energy_equity,1,too_few_events,,,,,,,
+category_b,energy_services,16,scored,0.1875,0.17653460413478805,0.5419611888114724,1.0,1.0,0.0,0.0
+category_b,miners,11,scored,0.0,0.11818217450656711,0.4212535444820235,,,0.0,0.0
+category_b,precious_metals,12,scored,0.0,0.11789763571275047,0.42062268825955035,,,0.0,0.0
+category_b,water,7,scored,0.14285714285714285,0.16301166357522173,0.5140426516928182,0.0,0.14285714285714285,0.0,0.0
