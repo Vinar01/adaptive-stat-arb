@@ -10,6 +10,20 @@ A Python research pipeline for ETF pair discovery, convergence prediction, and s
 - CUSUM monitoring, trade-selection rules, and multi-pair backtesting.
 - Transaction and borrow costs, exposure limits, deterministic tests, and saved experiment manifests.
 
+## Research workflow
+
+The pipeline separates pair formation, event labeling, predictive modeling, and portfolio accounting. Candidate discovery uses historical data available at each formation date. Divergence events are labeled according to their subsequent path, while model features and calibration inputs respect the chronological boundary.
+
+Prediction is treated as a trade-selection decision rather than a replacement for the spread model. The backtester applies position, exposure, and cost assumptions to the accepted events. Configuration and manifest files keep experiment settings inspectable, and the documentation distinguishes the independent implementation from the reference pair-discovery methodology.
+
+| Location | Responsibility |
+|---|---|
+| `src/adaptive_stat_arb` | Discovery, features, models, execution, and evaluation |
+| `configs` | Frozen study settings and universe configuration |
+| `scripts` | Data preparation and experiment orchestration |
+| `tests` | Leakage, labels, model behavior, and accounting checks |
+| `docs` | Methodology, data provenance, and scope boundaries |
+
 ## Stack
 
 Python, NumPy, pandas, SciPy, scikit-learn, statsmodels, XGBoost, and pytest, with optional PyTorch forecasting models.
