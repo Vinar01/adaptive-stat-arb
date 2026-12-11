@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "If you use this research implementation, cite the repository and the Sarmento–Horta source separately."
 title: "Adaptive Statistical Arbitrage: Unsupervised Pair Discovery, ML Convergence Prediction, and Structural-Break Detection"
 authors:
-  - name: "Adaptive Statistical Arbitrage contributors"
+  - name: "Vinar01"
 version: 0.1.0
 date-released: 2026-11-18
 type: software
+
+repository-code: "https://github.com/Vinar01/adaptive-stat-arb"
